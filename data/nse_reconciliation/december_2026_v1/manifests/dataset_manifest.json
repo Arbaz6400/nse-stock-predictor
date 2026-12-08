@@ -1,0 +1,58 @@
+{
+  "dataset_name": "December 2026 NSE reconciliation dataset v1",
+  "status": "NSE_RECONCILIATION_ONLY_NOT_FORWARD_VALIDATION",
+  "created_utc": "2026-12-08T16:20:18.021619+00:00",
+  "tickers": [
+    "HDFCBANK",
+    "INFY",
+    "ITC",
+    "RELIANCE",
+    "TCS"
+  ],
+  "dates": [
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-07"
+  ],
+  "expected_observations": 25,
+  "actual_observations": 25,
+  "price_volume_source": "Official NSE UDiFF Common Bhavcopy",
+  "additional_cross_check": "NSE Full Bhavcopy for 2026-12-07 only",
+  "original_yahoo_values_preserved": true,
+  "historical_files_modified": false,
+  "training_performed": false,
+  "features_or_targets_created": false,
+  "volume_override_count": 5,
+  "corporate_action_status": "Yahoo observations recorded; independent NSE verification not completed by this dataset builder.",
+  "limitations": [
+    "These dates have already been examined and are not untouched forward-validation observations.",
+    "NSE Bhavcopy does not independently provide Yahoo dividend or stock-split fields.",
+    "December corporate actions require separate NSE verification.",
+    "ITC historical demerger valuation remains unresolved."
+  ],
+  "source_sha256": {
+    "data/clean_v4/HDFCBANK.NS.csv": "1dd1b531fb7df9d5a54518bf8d18f0b3b6a17803fb52d3b41dd85eaf7b49811e",
+    "data/clean_v4/INFY.NS.csv": "931283bfaa0fdba25625cf800e60557c6b6385424356d3b2ac5c7afa3d94b668",
+    "data/clean_v4/ITC.NS.csv": "6c16f4e7b59b1ab5a600c2200d768148ea08d82b2061ef56fbcb00e12d977627",
+    "data/clean_v4/RELIANCE.NS.csv": "f215d2dd10dfded9c571c2e79deec8d387ef8f2c0212eac0f03810d83fda6cdb",
+    "data/clean_v4/TCS.NS.csv": "5ad529f3551631ded663a9a99ab6fb09b5ec2ad75c2f9a6b386540871d9880bb",
+    "data/nse_verification/december_2026/20261201.zip": "4b6347249888278c4aada8927d466c95098bd3010eba1fc824706686a9fd521d",
+    "data/nse_verification/december_2026/20261202.zip": "f65bd24e5805bd171214c68208f352ba1157ac6ad7a5c2ad4c224da3866ff8c2",
+    "data/nse_verification/december_2026/20261203.zip": "934552530dacbcbd0eda9609d648ddf0f06ca9f3ea6d52bfbf60b44a8647867a",
+    "data/nse_verification/december_2026/20261204.zip": "cb12f47b2b9924e993f110fdf6434f67419f4dd9f7d62b0d4ea13a6cf9ec73d5",
+    "data/nse_verification/december_2026/20261207.zip": "22eea73533f3a26eed104781781deada03ac7bbf9dda8b48606767b5589fd869",
+    "data/nse_verification/december_2026/sec_bhavdata_full_07122026.csv": "df7e0578f5400f946942d9ac6278642b894ec3f17345c2be7123ec9e5c2efa23",
+    "data/nse_verification/december_2026/verified_volume_overrides.csv": "48a05218ca4119ae5b384ca8634e583a404220f4fbc239c12528a9f9ffdaa180",
+    "data/raw_v2/HDFCBANK.NS.csv": "81741d6048a62b5c43c74da193a6f6c6c5af58d5181db10cbea891bea9fe56cb",
+    "data/raw_v2/INFY.NS.csv": "03b6e78ec0f1e397ef7fadda4044027ace7c174fd7ac845e76f708c0d4ffea25",
+    "data/raw_v2/ITC.NS.csv": "cbe98f27c5e4c46a1a00bba6254a453bcbab7357540587bbcca01c15fbe60373",
+    "data/raw_v2/RELIANCE.NS.csv": "2bb7fb80f368011a54dd9007fce9b7073e7c58effb96acfd8ae9b1ef49de9bc4",
+    "data/raw_v2/TCS.NS.csv": "268f57b3eb5c1ad05a152bde3316f9bb3b81529c40ae3fa5230188321f01b0c7"
+  },
+  "output_sha256": {
+    "data/nse_reconciliation/december_2026_v1/observations/verified_nse_ohlcv.csv": "b30f5ed6825da30a725d3ee3fae75ac7dec7a880f3e75f2ee478184643505751",
+    "data/nse_reconciliation/december_2026_v1/corporate_actions/yahoo_action_observations.csv": "2edabb31bf641a5764776b94d98f81703974d85dac2c2b23e91c867be1dc0ca0"
+  }
+}

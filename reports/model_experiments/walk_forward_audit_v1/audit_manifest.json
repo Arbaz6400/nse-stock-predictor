@@ -1,0 +1,36 @@
+{
+  "experiment": "independent_walk_forward_prediction_audit_v1",
+  "input_file": "reports/model_experiments/walk_forward_v1/walk_forward_predictions.csv",
+  "input_sha256": "e65579ad777f3e3c33ce99f107ef69ef9ba69a186398dba3dd52b737c0d43512",
+  "input_rows": 4500,
+  "methods": [
+    "Zero_Return",
+    "Training_Mean",
+    "Training_Median",
+    "Ridge",
+    "RandomForest",
+    "HistGradientBoosting"
+  ],
+  "unique_tickers": [
+    "HDFCBANK",
+    "INFY",
+    "ITC",
+    "RELIANCE",
+    "TCS"
+  ],
+  "unique_months": [
+    "2025-08",
+    "2025-09",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04"
+  ],
+  "parity_check": "PASS",
+  "zero_return_check": "PASS",
+  "historical_test_used": false,
+  "metrics_recomputed_from_predictions": true
+}

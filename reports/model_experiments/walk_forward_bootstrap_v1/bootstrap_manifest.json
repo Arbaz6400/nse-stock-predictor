@@ -1,0 +1,28 @@
+{
+  "experiment": "paired_date_block_bootstrap_v1",
+  "input": "reports/model_experiments/walk_forward_v1/walk_forward_predictions.csv",
+  "input_sha256": "e65579ad777f3e3c33ce99f107ef69ef9ba69a186398dba3dd52b737c0d43512",
+  "unique_prediction_dates": 150,
+  "tickers": [
+    "HDFCBANK",
+    "INFY",
+    "ITC",
+    "RELIANCE",
+    "TCS"
+  ],
+  "methods": [
+    "Training_Mean",
+    "Training_Median",
+    "Ridge",
+    "RandomForest",
+    "HistGradientBoosting"
+  ],
+  "baseline": "Zero_Return",
+  "block_length_dates": 20,
+  "repetitions": 5000,
+  "seed": 20261208,
+  "resampling": "circular_moving_block",
+  "all_stocks_kept_together_by_date": true,
+  "historical_test_used": false,
+  "interpretation": "Historical uncertainty analysis only; not prospective validation."
+}

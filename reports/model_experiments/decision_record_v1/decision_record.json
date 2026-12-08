@@ -1,0 +1,222 @@
+{
+  "record_id": "walk_forward_historical_decision_v1",
+  "created_at_utc": "2026-12-08T15:21:54.962886+00:00",
+  "project": "NSE five-session stock return research",
+  "status": "HISTORICAL_EXPERIMENT_REVIEWED",
+  "research_only": true,
+  "investment_signal": false,
+  "evaluation": {
+    "period": "2025-08 through 2026-04",
+    "unique_prediction_dates": 150,
+    "tickers": [
+      "HDFCBANK",
+      "INFY",
+      "ITC",
+      "RELIANCE",
+      "TCS"
+    ],
+    "prediction_rows_per_method": 750,
+    "total_prediction_rows": 4500,
+    "historical_test_used": false,
+    "training_protocol": "Expanding monthly training window. Validation labels admitted only after Target_End_Date was strictly earlier than the first prediction date of the month.",
+    "bootstrap": {
+      "method": "Paired circular date-block bootstrap",
+      "block_length_trading_dates": 20,
+      "repetitions": 5000,
+      "seed": 20261208,
+      "panel_preserves_all_five_tickers_per_date": true
+    }
+  },
+  "reference_baseline": {
+    "method": "Zero_Return",
+    "validation_mae": 0.022952,
+    "validation_rmse": 0.03163,
+    "role": "Primary reference benchmark"
+  },
+  "pooled_walk_forward_metrics": {
+    "Zero_Return": {
+      "mae": 0.022952,
+      "rmse": 0.03163
+    },
+    "Training_Mean": {
+      "mae": 0.023257,
+      "rmse": 0.032054,
+      "direction_accuracy_pct": 46.05
+    },
+    "Training_Median": {
+      "mae": 0.023237,
+      "rmse": 0.03207,
+      "direction_accuracy_pct": 46.05
+    },
+    "Ridge": {
+      "mae": 0.023682,
+      "rmse": 0.032664,
+      "direction_accuracy_pct": 45.25
+    },
+    "RandomForest": {
+      "mae": 0.024544,
+      "rmse": 0.033507,
+      "direction_accuracy_pct": 49.0
+    },
+    "HistGradientBoosting": {
+      "mae": 0.025385,
+      "rmse": 0.034568,
+      "direction_accuracy_pct": 49.4
+    }
+  },
+  "bootstrap_results": [
+    {
+      "method": "HistGradientBoosting",
+      "mae_improvement_pct": -10.5989721756,
+      "mae_ci_lower": -15.1297031424,
+      "mae_ci_upper": -6.0337660143,
+      "mae_difference": 0.0024326674,
+      "mae_difference_ci_lower": 0.0012973951,
+      "mae_difference_ci_upper": 0.0036054317,
+      "rmse_difference": 0.0029376434,
+      "rmse_difference_ci_lower": 0.0014758956,
+      "rmse_difference_ci_upper": 0.0041887172,
+      "interpretation": "WORSE_THAN_ZERO_RETURN"
+    },
+    {
+      "method": "RandomForest",
+      "mae_improvement_pct": -6.9363065954,
+      "mae_ci_lower": -11.2248530354,
+      "mae_ci_upper": -2.8513295796,
+      "mae_difference": 0.0015920154,
+      "mae_difference_ci_lower": 0.0006083897,
+      "mae_difference_ci_upper": 0.0027023414,
+      "rmse_difference": 0.0018768528,
+      "rmse_difference_ci_lower": 0.0006308231,
+      "rmse_difference_ci_upper": 0.0029960121,
+      "interpretation": "WORSE_THAN_ZERO_RETURN"
+    },
+    {
+      "method": "Ridge",
+      "mae_improvement_pct": -3.1823560812,
+      "mae_ci_lower": -6.3642469838,
+      "mae_ci_upper": 0.82983801,
+      "mae_difference": 0.0007304117,
+      "mae_difference_ci_lower": -0.0001672657,
+      "mae_difference_ci_upper": 0.0016847668,
+      "rmse_difference": 0.0010341704,
+      "rmse_difference_ci_lower": 2.92794e-05,
+      "rmse_difference_ci_upper": 0.0018664934,
+      "interpretation": "NO_CLEAR_DIFFERENCE"
+    },
+    {
+      "method": "Training_Mean",
+      "mae_improvement_pct": -1.3290290334,
+      "mae_ci_lower": -2.7376166114,
+      "mae_ci_upper": 0.3540465773,
+      "mae_difference": 0.0003050376,
+      "mae_difference_ci_lower": -7.1899e-05,
+      "mae_difference_ci_upper": 0.0007042846,
+      "rmse_difference": 0.0004235562,
+      "rmse_difference_ci_lower": -9.96791e-05,
+      "rmse_difference_ci_upper": 0.0008374052,
+      "interpretation": "NO_CLEAR_DIFFERENCE"
+    },
+    {
+      "method": "Training_Median",
+      "mae_improvement_pct": -1.2438694972,
+      "mae_ci_lower": -2.9165175377,
+      "mae_ci_upper": 0.8810131022,
+      "mae_difference": 0.0002854919,
+      "mae_difference_ci_lower": -0.0001778554,
+      "mae_difference_ci_upper": 0.0007620616,
+      "rmse_difference": 0.0004399348,
+      "rmse_difference_ci_lower": -0.0002015796,
+      "rmse_difference_ci_upper": 0.0009419164,
+      "interpretation": "NO_CLEAR_DIFFERENCE"
+    }
+  ],
+  "decisions": {
+    "Zero_Return": "RETAIN_AS_REFERENCE_BASELINE",
+    "Training_Mean": "NO_DEMONSTRATED_IMPROVEMENT; retain as a simple comparison only",
+    "Training_Median": "NO_DEMONSTRATED_IMPROVEMENT; retain as a simple comparison only",
+    "Ridge": "NO_DEMONSTRATED_MAE_IMPROVEMENT; RMSE difference interval is above zero",
+    "RandomForest": "REJECT_THIS_CONFIGURATION_FOR_THIS_EVALUATION; MAE and RMSE are worse than zero-return",
+    "HistGradientBoosting": "REJECT_THIS_CONFIGURATION_FOR_THIS_EVALUATION; MAE and RMSE are worse than zero-return"
+  },
+  "limitations": [
+    "The validation period has been inspected repeatedly and is not an untouched prospective test.",
+    "The bootstrap intervals are exploratory and do not include a multiple-comparison correction across methods.",
+    "The results apply only to the five research stocks, the current feature set, model configurations, and evaluation period.",
+    "A confidence interval crossing zero does not establish equivalence or prove that a method is useful.",
+    "The results do not prove that all machine-learning approaches are ineffective.",
+    "No investment recommendation, BUY/SELL signal, or profitability claim is supported."
+  ],
+  "next_phase": {
+    "name": "Prospective forward validation design",
+    "status": "NOT_STARTED",
+    "rule": "Freeze the research pipeline and model-selection decisions before collecting future predictions. Evaluate only after each five-session target has matured."
+  },
+  "evidence_files": [
+    {
+      "path": "reports/model_experiments/walk_forward_v1/walk_forward_predictions.csv",
+      "sha256": "e65579ad777f3e3c33ce99f107ef69ef9ba69a186398dba3dd52b737c0d43512",
+      "size_bytes": 500126
+    },
+    {
+      "path": "reports/model_experiments/walk_forward_v1/monthly_training_log.csv",
+      "sha256": "c8ce5f2b97ffec0f5ba33421261fb09bcebc4381cbdafbf4a0c5685d90a40964",
+      "size_bytes": 478
+    },
+    {
+      "path": "reports/model_experiments/walk_forward_v1/walk_forward_metrics.csv",
+      "sha256": "456136c9be839735168b9eb2dab5f6df864cc672eb49e36b2e98616bff105a95",
+      "size_bytes": 58799
+    },
+    {
+      "path": "reports/model_experiments/walk_forward_v1/walk_forward_metrics_by_stock.csv",
+      "sha256": "a1bddb3a5e902674ac7ebb07ec9ad05e9e0c999ea2f494f5f2c230304b852d5b",
+      "size_bytes": 5279
+    },
+    {
+      "path": "reports/model_experiments/walk_forward_v1/experiment_manifest.json",
+      "sha256": "337f51fc80e8b3252c7489afeedf8c3cea5613300f81155eb305fb204b2b52dc",
+      "size_bytes": 1869
+    },
+    {
+      "path": "reports/model_experiments/walk_forward_audit_v1/independent_metrics.csv",
+      "sha256": "dc3ad4787c91ad3736c8094748c246db168efc14abe0301d98887139e228006a",
+      "size_bytes": 58724
+    },
+    {
+      "path": "reports/model_experiments/walk_forward_audit_v1/pooled_comparison.csv",
+      "sha256": "52184be550ddce3f80c11caad972ee4a98dc5b2f0bf7520829e2a306f52f55b7",
+      "size_bytes": 1334
+    },
+    {
+      "path": "reports/model_experiments/walk_forward_audit_v1/ticker_comparison.csv",
+      "sha256": "f7802e98525d49e7186d54018f97ebc5f98b201f24af200db6d7c2f7f0ef8be0",
+      "size_bytes": 5982
+    },
+    {
+      "path": "reports/model_experiments/walk_forward_audit_v1/monthly_comparison.csv",
+      "sha256": "48f9c02ab3f819d6dea9c022f4e9b13aac415f0e0b02b428594f2bcad7b27f42",
+      "size_bytes": 10393
+    },
+    {
+      "path": "reports/model_experiments/walk_forward_audit_v1/ticker_month_comparison.csv",
+      "sha256": "9d42652bf41a9e271b7928bb32917f2d37070c5db8f1b1509a76fe06b30f89e2",
+      "size_bytes": 53976
+    },
+    {
+      "path": "reports/model_experiments/walk_forward_audit_v1/audit_manifest.json",
+      "sha256": "2499a951a92098db32b9a53f9096f9a1b5830c738bf8042344401ae8c9ad138a",
+      "size_bytes": 796
+    },
+    {
+      "path": "reports/model_experiments/walk_forward_bootstrap_v1/bootstrap_results.csv",
+      "sha256": "b312583bf6cde4711322f6fa26bd7163912c5f984a6242bd44e9a0cc627eb700",
+      "size_bytes": 1503
+    },
+    {
+      "path": "reports/model_experiments/walk_forward_bootstrap_v1/bootstrap_manifest.json",
+      "sha256": "171a49b1d9f690ccbac1f544a9c81c86d35cef1d7f6a4fdd8d570a4607db0711",
+      "size_bytes": 773
+    }
+  ]
+}

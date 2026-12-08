@@ -1,0 +1,68 @@
+{
+  "experiment": "pooled_models_v1",
+  "status": "VALIDATION_EVALUATED",
+  "training_rows": 3575,
+  "validation_rows": 750,
+  "historical_test_evaluated": false,
+  "features": [
+    "Daily_Return_1D",
+    "Momentum_5D",
+    "Momentum_10D",
+    "Momentum_20D",
+    "Close_vs_SMA20",
+    "Close_vs_SMA50",
+    "Close_vs_SMA200",
+    "RSI_14",
+    "MACD_Pct",
+    "MACD_Signal_Pct",
+    "MACD_Histogram_Pct",
+    "Volatility_5D",
+    "Volatility_10D",
+    "Volatility_20D",
+    "Open_Gap_Return",
+    "Open_Close_Return",
+    "High_Low_Range",
+    "Close_Location",
+    "ATR_14_Pct",
+    "Log_Volume_Ratio_20",
+    "Log_Volume_Change_1D"
+  ],
+  "target": "Target_Return_5D",
+  "models": [
+    "Ridge",
+    "RandomForest",
+    "HistGradientBoosting"
+  ],
+  "random_seed": 42,
+  "training_only_baselines": {
+    "HDFCBANK": {
+      "mean": 0.003009149154719108,
+      "median": 0.0037303917063955,
+      "majority_direction": 1
+    },
+    "INFY": {
+      "mean": 0.0016501756782760066,
+      "median": 0.00356139144789535,
+      "majority_direction": 1
+    },
+    "ITC": {
+      "mean": 0.0029297279959088623,
+      "median": 0.0021758994639196,
+      "majority_direction": 1
+    },
+    "RELIANCE": {
+      "mean": 0.0022824103826988825,
+      "median": 0.00301287503919585,
+      "majority_direction": 1
+    },
+    "TCS": {
+      "mean": 0.0011878783802699532,
+      "median": 0.00050389088117715,
+      "majority_direction": 1
+    }
+  },
+  "outputs": [
+    "reports/model_experiments/experiment_v1/validation_metrics.csv",
+    "reports/model_experiments/experiment_v1/validation_predictions.csv"
+  ]
+}

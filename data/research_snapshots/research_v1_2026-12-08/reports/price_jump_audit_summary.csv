@@ -1,0 +1,2 @@
+Audit,Observations,Verified,Exceptions,Verification_Method
+Daily price-jump observations,48,48,0,Official NSE bhavcopy OHLCV comparison with documented historical share-unit normalization

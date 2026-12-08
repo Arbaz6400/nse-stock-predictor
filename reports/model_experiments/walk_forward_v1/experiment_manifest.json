@@ -1,0 +1,71 @@
+{
+  "experiment": "monthly_walk_forward_v1",
+  "status": "VALIDATION_EVALUATED",
+  "source": "data/split_plans/historical_v1/historical_split_assignments.csv",
+  "features": [
+    "Daily_Return_1D",
+    "Momentum_5D",
+    "Momentum_10D",
+    "Momentum_20D",
+    "Close_vs_SMA20",
+    "Close_vs_SMA50",
+    "Close_vs_SMA200",
+    "RSI_14",
+    "MACD_Pct",
+    "MACD_Signal_Pct",
+    "MACD_Histogram_Pct",
+    "Volatility_5D",
+    "Volatility_10D",
+    "Volatility_20D",
+    "Open_Gap_Return",
+    "Open_Close_Return",
+    "High_Low_Range",
+    "Close_Location",
+    "ATR_14_Pct",
+    "Log_Volume_Ratio_20",
+    "Log_Volume_Change_1D"
+  ],
+  "target": "Target_Return_5D",
+  "retraining_unit": "calendar_month",
+  "training_rule": "Target_End_Date < first_prediction_date_of_month",
+  "original_training_rows": 3575,
+  "validation_rows": 750,
+  "months_evaluated": 9,
+  "historical_test_evaluated": false,
+  "historical_test_rows_used": 0,
+  "random_seed": 42,
+  "methods": [
+    "Zero_Return",
+    "Training_Mean",
+    "Training_Median",
+    "Ridge",
+    "RandomForest",
+    "HistGradientBoosting"
+  ],
+  "model_configuration": {
+    "Ridge": {
+      "alpha": 10.0
+    },
+    "RandomForest": {
+      "n_estimators": 400,
+      "max_depth": null,
+      "min_samples_leaf": 10,
+      "max_features": 0.8,
+      "random_state": 42
+    },
+    "HistGradientBoosting": {
+      "max_iter": 200,
+      "learning_rate": 0.05,
+      "max_leaf_nodes": 15,
+      "min_samples_leaf": 20,
+      "l2_regularization": 1.0,
+      "random_state": 42
+    }
+  },
+  "outputs": [
+    "reports/model_experiments/walk_forward_v1/walk_forward_predictions.csv",
+    "reports/model_experiments/walk_forward_v1/monthly_training_log.csv",
+    "reports/model_experiments/walk_forward_v1/walk_forward_metrics.csv",
+    "reports/model_experiments/walk_forward_v1/walk_forward_metrics_by_stock.csv"
+  ]
+}

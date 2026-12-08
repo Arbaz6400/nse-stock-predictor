@@ -1,0 +1,31 @@
+# Python environment and cache
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Secrets and certificates
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Generated model artifacts
+/artifacts/
+
+# Ignore all data by default
+/data/*
+!/data/
+
+# Explicitly preserve verified research inputs and evidence
+!/data/clean_v4/
+!/data/raw_v2/
+!/data/nse_verification/
+!/data/nse_reconciliation/
+!/data/research_snapshots/
+
+# Ignore unrelated root-level market data files
+/*.csv
+/*.zip

@@ -1,0 +1,6 @@
+Ticker,Rows,First_Date,Last_Date,Duplicate_Dates,Invalid_Dates,Rows_With_Missing_Numeric_Values,Zero_Or_Negative_Volume_Rows,Invalid_OHLC_Rows,Large_Price_Moves,Volume_Spikes,Volume_Collapses,Adjustment_Factor_Changes,Factor_Changes_With_Dividends,Factor_Changes_Without_Dividends,Rows_Flagged_For_Review
+HDFCBANK,1235,2021-12-07,2026-12-07,0,0,0,0,0,9,6,3,6,6,0,22
+INFY,1235,2021-12-07,2026-12-07,0,0,0,0,0,15,7,2,10,10,0,29
+ITC,1235,2021-12-07,2026-12-07,0,0,0,0,0,5,9,2,10,10,0,23
+RELIANCE,1235,2021-12-07,2026-12-07,0,0,0,0,0,8,2,2,5,5,0,15
+TCS,1235,2021-12-07,2026-12-07,0,0,0,0,0,12,2,3,20,20,0,36

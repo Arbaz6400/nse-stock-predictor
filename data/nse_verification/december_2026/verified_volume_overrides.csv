@@ -1,0 +1,6 @@
+Date,Ticker,Original_Volume,Verified_NSE_Volume,Volume_Difference,Verification_Status,UDiFF_Source,Full_Bhavcopy_Source,Fresh_Yahoo_Source
+2026-12-07,HDFCBANK,17559555,16619975,939580,VERIFIED,20261207.zip,sec_bhavdata_full_07122026.csv,yahoo_fresh_recheck_20261207.csv
+2026-12-07,INFY,15635849,15200229,435620,VERIFIED,20261207.zip,sec_bhavdata_full_07122026.csv,yahoo_fresh_recheck_20261207.csv
+2026-12-07,ITC,6818983,6385534,433449,VERIFIED,20261207.zip,sec_bhavdata_full_07122026.csv,yahoo_fresh_recheck_20261207.csv
+2026-12-07,RELIANCE,19455736,18515939,939797,VERIFIED,20261207.zip,sec_bhavdata_full_07122026.csv,yahoo_fresh_recheck_20261207.csv
+2026-12-07,TCS,6549625,6417949,131676,VERIFIED,20261207.zip,sec_bhavdata_full_07122026.csv,yahoo_fresh_recheck_20261207.csv

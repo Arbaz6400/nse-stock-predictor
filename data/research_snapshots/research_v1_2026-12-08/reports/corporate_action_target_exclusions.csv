@@ -1,0 +1,6 @@
+Ticker,Start_Date,End_Date,Horizon_Sessions,Event_Date,Event,Exclude_From_Training,Exclude_From_Evaluation,Reason
+ITC,2024-12-30,2025-01-06,5,2025-01-06,ITC Hotels demerger,True,True,Spin-off entitlement valuation is unresolved; Yahoo adjustment is not independently verified.
+ITC,2024-12-31,2025-01-07,5,2025-01-06,ITC Hotels demerger,True,True,Spin-off entitlement valuation is unresolved; Yahoo adjustment is not independently verified.
+ITC,2025-01-01,2025-01-08,5,2025-01-06,ITC Hotels demerger,True,True,Spin-off entitlement valuation is unresolved; Yahoo adjustment is not independently verified.
+ITC,2025-01-02,2025-01-09,5,2025-01-06,ITC Hotels demerger,True,True,Spin-off entitlement valuation is unresolved; Yahoo adjustment is not independently verified.
+ITC,2025-01-03,2025-01-10,5,2025-01-06,ITC Hotels demerger,True,True,Spin-off entitlement valuation is unresolved; Yahoo adjustment is not independently verified.

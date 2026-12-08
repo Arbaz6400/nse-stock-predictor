@@ -1,0 +1,45 @@
+{
+  "name": "baseline_evaluation_v1",
+  "input": "data/split_plans/historical_v1/historical_split_assignments.csv",
+  "forecast_methods": [
+    "Zero_Return",
+    "Training_Mean",
+    "Training_Median"
+  ],
+  "training_rows": 3575,
+  "validation_rows": 750,
+  "historical_test_rows": 775,
+  "training_statistics_by_ticker": {
+    "HDFCBANK": {
+      "mean": 0.003009149154719108,
+      "median": 0.0037303917063955
+    },
+    "INFY": {
+      "mean": 0.0016501756782760066,
+      "median": 0.00356139144789535
+    },
+    "ITC": {
+      "mean": 0.0029297279959088623,
+      "median": 0.0021758994639196
+    },
+    "RELIANCE": {
+      "mean": 0.0022824103826988825,
+      "median": 0.00301287503919585
+    },
+    "TCS": {
+      "mean": 0.0011878783802699532,
+      "median": 0.00050389088117715
+    }
+  },
+  "metrics": [
+    "MAE",
+    "RMSE",
+    "Directional_Accuracy_Pct",
+    "Mean_Actual_Return",
+    "Mean_Predicted_Return",
+    "Forecast_Bias"
+  ],
+  "historical_test_is_pristine": false,
+  "model_training_performed": false,
+  "status": "BASELINES_EVALUATED_RESEARCH_ONLY"
+}

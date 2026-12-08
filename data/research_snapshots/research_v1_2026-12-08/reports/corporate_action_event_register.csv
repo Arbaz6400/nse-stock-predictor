@@ -1,0 +1,55 @@
+Ticker,Event_Date,Event_Type,Amount_or_Ratio,Verification_Status,Treatment
+HDFCBANK,2022-05-12,Dividend,7.75,NSE verified,Keep: dividend-aware total-return target
+HDFCBANK,2023-05-16,Dividend,9.5,NSE verified,Keep: dividend-aware total-return target
+HDFCBANK,2024-05-10,Dividend,9.75,NSE verified,Keep: dividend-aware total-return target
+HDFCBANK,2025-06-27,Dividend,11.0,NSE verified,Keep: dividend-aware total-return target
+HDFCBANK,2025-07-25,Dividend,2.5,NSE verified,Keep: dividend-aware total-return target
+HDFCBANK,2025-08-26,Stock split/bonus,2.0,NSE verified,Keep: verified share-unit adjustment
+HDFCBANK,2026-06-19,Dividend,13.0,NSE verified,Keep: dividend-aware total-return target
+INFY,2022-05-31,Dividend,16.0,NSE verified,Keep: dividend-aware total-return target
+INFY,2022-10-27,Dividend,16.5,NSE verified,Keep: dividend-aware total-return target
+INFY,2023-06-02,Dividend,17.5,NSE verified,Keep: dividend-aware total-return target
+INFY,2023-10-25,Dividend,18.0,NSE verified,Keep: dividend-aware total-return target
+INFY,2024-05-31,Dividend,28.0,NSE verified,Keep: dividend-aware total-return target
+INFY,2024-10-29,Dividend,21.0,NSE verified,Keep: dividend-aware total-return target
+INFY,2025-05-30,Dividend,22.0,NSE verified,Keep: dividend-aware total-return target
+INFY,2025-10-27,Dividend,23.0,NSE verified,Keep: dividend-aware total-return target
+INFY,2026-06-10,Dividend,25.0,NSE verified,Keep: dividend-aware total-return target
+INFY,2026-11-03,Dividend,26.0,NSE verified,Keep: dividend-aware total-return target
+ITC,2022-02-14,Dividend,5.25,NSE verified,Keep: dividend-aware total-return target
+ITC,2022-05-26,Dividend,6.25,NSE verified,Keep: dividend-aware total-return target
+ITC,2023-02-15,Dividend,6.0,NSE verified,Keep: dividend-aware total-return target
+ITC,2023-05-30,Dividend,9.5,NSE verified,Keep: dividend-aware total-return target
+ITC,2024-02-08,Dividend,6.25,NSE verified,Keep: dividend-aware total-return target
+ITC,2024-06-04,Dividend,7.5,NSE verified,Keep: dividend-aware total-return target
+ITC,2025-01-06,Demerger,,Unresolved,Exclude crossing target windows
+ITC,2025-02-12,Dividend,6.5,NSE verified,Keep: dividend-aware total-return target
+ITC,2025-05-28,Dividend,7.85,NSE verified,Keep: dividend-aware total-return target
+ITC,2026-02-04,Dividend,6.5,NSE verified,Keep: dividend-aware total-return target
+ITC,2026-05-27,Dividend,8.0,NSE verified,Keep: dividend-aware total-return target
+RELIANCE,2022-08-18,Dividend,4.0,NSE verified,Keep: dividend-aware total-return target
+RELIANCE,2023-08-21,Dividend,4.5,NSE verified,Keep: dividend-aware total-return target
+RELIANCE,2024-08-19,Dividend,5.0,NSE verified,Keep: dividend-aware total-return target
+RELIANCE,2024-10-28,Stock split/bonus,2.0,NSE verified,Keep: verified share-unit adjustment
+RELIANCE,2025-08-14,Dividend,5.5,NSE verified,Keep: dividend-aware total-return target
+RELIANCE,2026-06-05,Dividend,6.0,NSE verified,Keep: dividend-aware total-return target
+TCS,2022-01-19,Dividend,7.0,NSE verified,Keep: dividend-aware total-return target
+TCS,2022-05-25,Dividend,22.0,NSE verified,Keep: dividend-aware total-return target
+TCS,2022-07-14,Dividend,8.0,NSE verified,Keep: dividend-aware total-return target
+TCS,2022-10-17,Dividend,8.0,NSE verified,Keep: dividend-aware total-return target
+TCS,2023-01-16,Dividend,75.0,NSE verified,Keep: dividend-aware total-return target
+TCS,2023-06-15,Dividend,24.0,NSE verified,Keep: dividend-aware total-return target
+TCS,2023-07-20,Dividend,9.0,NSE verified,Keep: dividend-aware total-return target
+TCS,2023-10-19,Dividend,9.0,NSE verified,Keep: dividend-aware total-return target
+TCS,2024-01-19,Dividend,27.0,NSE verified,Keep: dividend-aware total-return target
+TCS,2024-05-16,Dividend,28.0,NSE verified,Keep: dividend-aware total-return target
+TCS,2024-07-19,Dividend,10.0,NSE verified,Keep: dividend-aware total-return target
+TCS,2024-10-18,Dividend,10.0,NSE verified,Keep: dividend-aware total-return target
+TCS,2025-01-17,Dividend,76.0,NSE verified,Keep: dividend-aware total-return target
+TCS,2025-06-04,Dividend,30.0,NSE verified,Keep: dividend-aware total-return target
+TCS,2025-07-16,Dividend,11.0,NSE verified,Keep: dividend-aware total-return target
+TCS,2025-10-15,Dividend,11.0,NSE verified,Keep: dividend-aware total-return target
+TCS,2026-01-16,Dividend,57.0,NSE verified,Keep: dividend-aware total-return target
+TCS,2026-05-25,Dividend,31.0,NSE verified,Keep: dividend-aware total-return target
+TCS,2026-07-15,Dividend,12.0,NSE verified,Keep: dividend-aware total-return target
+TCS,2026-10-14,Dividend,12.0,NSE verified,Keep: dividend-aware total-return target
