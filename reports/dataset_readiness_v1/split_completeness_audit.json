@@ -1,0 +1,25 @@
+{
+  "audit_name": "Independent chronological split completeness audit",
+  "created_at_utc": "2026-12-08T17:53:59.533990+00:00",
+  "result": "PASS",
+  "checks": {
+    "every_row_has_correct_independent_split": true,
+    "first_embargo_is_complete": true,
+    "second_embargo_is_complete": true,
+    "all_tickers_share_same_date_split": true,
+    "training_targets_mature_before_validation": true,
+    "validation_targets_mature_before_historical_test": true,
+    "no_duplicate_ticker_date": true
+  },
+  "row_count": 5150,
+  "split_counts": {
+    "TRAIN": 3575,
+    "HISTORICAL_TEST": 775,
+    "VALIDATION": 750,
+    "EMBARGO_BEFORE_VALIDATION": 25,
+    "EMBARGO_BEFORE_TEST": 25
+  },
+  "training_boundary": "2025-08-26",
+  "historical_test_boundary": "2026-04-16",
+  "historical_test_is_pristine": false
+}

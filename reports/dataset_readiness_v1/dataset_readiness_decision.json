@@ -1,0 +1,163 @@
+{
+  "record_id": "dataset_readiness_v1",
+  "created_at_utc": "2026-12-08T17:53:59.842599+00:00",
+  "project": "NSE five-session stock return research",
+  "status": "DATASET_CONSTRUCTION_VALIDATED_PROSPECTIVE_VALIDATION_REQUIRED",
+  "research_only": true,
+  "investment_signal": false,
+  "scope": {
+    "tickers": [
+      "HDFCBANK",
+      "INFY",
+      "ITC",
+      "RELIANCE",
+      "TCS"
+    ],
+    "target_horizon_trading_sessions": 5,
+    "target": "Adj Close[t+5] / Adj Close[t] - 1",
+    "dataset_version": "V2",
+    "rows": 5150,
+    "features": 21,
+    "prediction_date_start": "2022-09-23",
+    "prediction_date_end": "2026-11-30",
+    "latest_target_end_date": "2026-12-07"
+  },
+  "readiness_assessment": {
+    "source_data_structural_validation": "PASS",
+    "nse_price_volume_verification": "PASS_WITH_DOCUMENTED_EXCEPTIONS",
+    "corporate_action_review": "PASS_WITH_ITC_DEMERGER_LIMITATION",
+    "feature_formula_independent_audit": "PASS",
+    "target_alignment_and_maturity": "PASS",
+    "future_perturbation_causality_test": "PASS_25_OF_25",
+    "chronological_split_completeness": "PASS",
+    "predictive_performance": "NOT_ESTABLISHED",
+    "production_readiness": "NOT_READY"
+  },
+  "feature_and_target_policy": {
+    "features_use_dividend_unadjusted_ohlc": true,
+    "target_uses_adjusted_close": true,
+    "target_definition": "Adj Close[t+5] / Adj Close[t] - 1",
+    "future_features_used": false,
+    "volume_outliers_silently_removed_or_capped": false,
+    "rsi_definition": "Simple rolling average gain/loss RSI, not Wilder-smoothed RSI"
+  },
+  "corporate_action_limitations": [
+    "ITC demerger methodology remains unresolved.",
+    "Five ITC target windows crossing the demerger were excluded.",
+    "The proposed ITC Sproutlife amalgamation was pending approvals in the reviewed announcement; no ITC fresh-share issuance was indicated in the reviewed scheme.",
+    "December 2026 announcement review was targeted to the five research stocks and retrieved NSE records; it is not a guarantee that every possible corporate action was captured.",
+    "No mechanical OHLC rebuild was indicated by the reviewed December 2026 events."
+  ],
+  "chronological_split": {
+    "training_boundary": "2025-08-26",
+    "historical_test_boundary": "2026-04-16",
+    "allocation": {
+      "TRAIN": 3575,
+      "EMBARGO_BEFORE_VALIDATION": 25,
+      "VALIDATION": 750,
+      "EMBARGO_BEFORE_TEST": 25,
+      "HISTORICAL_TEST": 775
+    },
+    "independent_completeness_audit": "PASS",
+    "historical_test_is_pristine": false
+  },
+  "historical_model_findings": {
+    "zero_return_baseline_remains_primary_reference": true,
+    "no_tested_model_demonstrated_clear_mae_improvement": true,
+    "random_forest_configuration": "WORSE_THAN_ZERO_RETURN",
+    "hist_gradient_boosting_configuration": "WORSE_THAN_ZERO_RETURN",
+    "ridge": "NO_CLEAR_MAE_DIFFERENCE",
+    "training_mean": "NO_CLEAR_DIFFERENCE",
+    "training_median": "NO_CLEAR_DIFFERENCE",
+    "historical_validation_repeatedly_inspected": true,
+    "historical_test_used_for_model_selection": false
+  },
+  "limitations": [
+    "The dataset contains only five research stocks and does not establish broad NSE-universe generalization.",
+    "Historical validation was repeatedly inspected and is not an untouched prospective test.",
+    "Historical test results must not be used for further model selection.",
+    "Causal feature calculations do not prove that every source value was available at the exact historical prediction time.",
+    "ITC demerger treatment remains a documented limitation.",
+    "No predictive improvement over the zero-return baseline has been established.",
+    "No investment recommendation, BUY/SELL signal, or profitability claim is supported."
+  ],
+  "next_phase": {
+    "name": "Prospective forward validation",
+    "status": "NOT_STARTED",
+    "requirements": [
+      "Freeze feature definitions and model-selection decisions.",
+      "Freeze the prediction and data collection procedure.",
+      "Record predictions before their five-session outcomes are known.",
+      "Evaluate only after each target has matured.",
+      "Compare against the zero-return baseline.",
+      "Do not tune against prospective evaluation results."
+    ]
+  },
+  "evidence_files": [
+    {
+      "path": "data/research_snapshots/research_v1_2026-12-08/snapshot_metadata.json",
+      "sha256": "3ea739e2fdbfbcf012533535d93d24967aaf33399cceb5486bbbc5af2d883e45",
+      "size_bytes": 2285
+    },
+    {
+      "path": "data/processed_v1/features_targets_v1.csv",
+      "sha256": "9a013f06e67d4897839bf98596402500f6666484bc8c92d72ea716ce656ff943",
+      "size_bytes": 2491449
+    },
+    {
+      "path": "data/processed_v1/dataset_manifest_v1.json",
+      "sha256": "fb60fac072888b17f1a5c4896d7bbccd6f4e6669946fa2c81e20bc2bdc857bf6",
+      "size_bytes": 3784
+    },
+    {
+      "path": "data/processed_v2/features_targets_v2.csv",
+      "sha256": "2a90133ba72c82f75f84c30dddfc62ffc4154eff9642ddfdd7a8e26e2a1c0f93",
+      "size_bytes": 2321026
+    },
+    {
+      "path": "data/processed_v2/dataset_manifest_v2.json",
+      "sha256": "e71b162379d7c6c0c71b488bb8ae50d5e18122dfaed8fed0eb027d703a2a0e55",
+      "size_bytes": 1034
+    },
+    {
+      "path": "data/split_plans/historical_v1/historical_split_assignments.csv",
+      "sha256": "b1214f6e65ce8f7c4b4ac69a8e2a055134c0ab2d6ad32e540ff0d2a7676ba221",
+      "size_bytes": 2357842
+    },
+    {
+      "path": "data/split_plans/historical_v1/historical_split_summary.csv",
+      "sha256": "f8dd2259c8b40588e4a48651ec3c77ae5d003bf7cf42bcdcf508a1009ccc9051",
+      "size_bytes": 197
+    },
+    {
+      "path": "data/split_plans/historical_v1/historical_split_manifest.json",
+      "sha256": "cb7acce8b324060c0fb6dfde4a83555a011f1b4b6e8849b6b1bb0c7cc94d0c66",
+      "size_bytes": 867
+    },
+    {
+      "path": "reports/model_experiments/decision_record_v1/decision_record.json",
+      "sha256": "414b266ce6439a586616891d9006749c396126e50873d39cb89dead61c68739c",
+      "size_bytes": 8510
+    },
+    {
+      "path": "reports/model_experiments/walk_forward_audit_v1/independent_metrics.csv",
+      "sha256": "dc3ad4787c91ad3736c8094748c246db168efc14abe0301d98887139e228006a",
+      "size_bytes": 58724
+    },
+    {
+      "path": "reports/model_experiments/walk_forward_bootstrap_v1/bootstrap_results.csv",
+      "sha256": "b312583bf6cde4711322f6fa26bd7163912c5f984a6242bd44e9a0cc627eb700",
+      "size_bytes": 1503
+    },
+    {
+      "path": "data/nse_verification/december_2026/corporate_action_review.csv",
+      "sha256": "e66ef0705fe81f83a100f84444c1121a7c6edb943d9807de004de1d9461611eb",
+      "size_bytes": 3385
+    },
+    {
+      "path": "reports/dataset_readiness_v1/split_completeness_audit.json",
+      "sha256": "077c2dc7a8e2c167b2d164514f52ba3ce4d9a913b45c097941526598e50d06bc",
+      "size_bytes": 805
+    }
+  ]
+}
