@@ -29,3 +29,11 @@ __pycache__/
 # Ignore unrelated root-level market data files
 /*.csv
 /*.zip
+
+# Prospective feature-generation evidence
+!/data/prospective_v1/
+!/data/prospective_v1/**
+
+# Prospective feature-generation evidence
+!/data/prospective_v1/
+!/data/prospective_v1/**

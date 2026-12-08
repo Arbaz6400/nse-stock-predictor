@@ -1,0 +1,211 @@
+{
+  "name": "prospective_features_v1",
+  "status": "FEATURES_CREATED_HISTORICAL_PARITY_PASSED",
+  "prediction_date": "2026-12-07",
+  "tickers": [
+    "HDFCBANK",
+    "INFY",
+    "ITC",
+    "RELIANCE",
+    "TCS"
+  ],
+  "row_count": 5,
+  "feature_count": 21,
+  "features": [
+    "Daily_Return_1D",
+    "Momentum_5D",
+    "Momentum_10D",
+    "Momentum_20D",
+    "Close_vs_SMA20",
+    "Close_vs_SMA50",
+    "Close_vs_SMA200",
+    "RSI_14",
+    "MACD_Pct",
+    "MACD_Signal_Pct",
+    "MACD_Histogram_Pct",
+    "Volatility_5D",
+    "Volatility_10D",
+    "Volatility_20D",
+    "Open_Gap_Return",
+    "Open_Close_Return",
+    "High_Low_Range",
+    "Close_Location",
+    "ATR_14_Pct",
+    "Log_Volume_Ratio_20",
+    "Log_Volume_Change_1D"
+  ],
+  "target_calculated": false,
+  "future_data_used_for_features": false,
+  "historical_reference": "data/processed_v2/features_targets_v2.csv",
+  "historical_reference_sha256": "2a90133ba72c82f75f84c30dddfc62ffc4154eff9642ddfdd7a8e26e2a1c0f93",
+  "historical_rows_compared": 5150,
+  "historical_feature_parity": {
+    "status": "PASS",
+    "relative_tolerance": 1e-10,
+    "absolute_tolerance": 1e-12,
+    "features": [
+      {
+        "feature": "Daily_Return_1D",
+        "passed": true,
+        "max_absolute_difference": 9.985502008591496e-17
+      },
+      {
+        "feature": "Momentum_5D",
+        "passed": true,
+        "max_absolute_difference": 9.974659986866641e-17
+      },
+      {
+        "feature": "Momentum_10D",
+        "passed": true,
+        "max_absolute_difference": 9.974659986866641e-17
+      },
+      {
+        "feature": "Momentum_20D",
+        "passed": true,
+        "max_absolute_difference": 9.974659986866641e-17
+      },
+      {
+        "feature": "Close_vs_SMA20",
+        "passed": true,
+        "max_absolute_difference": 9.974659986866641e-17
+      },
+      {
+        "feature": "Close_vs_SMA50",
+        "passed": true,
+        "max_absolute_difference": 9.974659986866641e-17
+      },
+      {
+        "feature": "Close_vs_SMA200",
+        "passed": true,
+        "max_absolute_difference": 9.93129189996722e-17
+      },
+      {
+        "feature": "RSI_14",
+        "passed": true,
+        "max_absolute_difference": 1.4210854715202004e-14
+      },
+      {
+        "feature": "MACD_Pct",
+        "passed": true,
+        "max_absolute_difference": 9.990923019453923e-17
+      },
+      {
+        "feature": "MACD_Signal_Pct",
+        "passed": true,
+        "max_absolute_difference": 9.985502008591496e-17
+      },
+      {
+        "feature": "MACD_Histogram_Pct",
+        "passed": true,
+        "max_absolute_difference": 9.996344030316351e-17
+      },
+      {
+        "feature": "Volatility_5D",
+        "passed": true,
+        "max_absolute_difference": 9.974659986866641e-17
+      },
+      {
+        "feature": "Volatility_10D",
+        "passed": true,
+        "max_absolute_difference": 9.8879238130678e-17
+      },
+      {
+        "feature": "Volatility_20D",
+        "passed": true,
+        "max_absolute_difference": 9.974659986866641e-17
+      },
+      {
+        "feature": "Open_Gap_Return",
+        "passed": true,
+        "max_absolute_difference": 9.974659986866641e-17
+      },
+      {
+        "feature": "Open_Close_Return",
+        "passed": true,
+        "max_absolute_difference": 9.990923019453923e-17
+      },
+      {
+        "feature": "High_Low_Range",
+        "passed": true,
+        "max_absolute_difference": 9.8879238130678e-17
+      },
+      {
+        "feature": "Close_Location",
+        "passed": true,
+        "max_absolute_difference": 1.1102230246251565e-16
+      },
+      {
+        "feature": "ATR_14_Pct",
+        "passed": true,
+        "max_absolute_difference": 9.8879238130678e-17
+      },
+      {
+        "feature": "Log_Volume_Ratio_20",
+        "passed": true,
+        "max_absolute_difference": 1.3322676295501878e-15
+      },
+      {
+        "feature": "Log_Volume_Change_1D",
+        "passed": true,
+        "max_absolute_difference": 2.220446049250313e-15
+      }
+    ]
+  },
+  "source_files": [
+    {
+      "ticker": "HDFCBANK",
+      "source_file": "data/clean_v4/HDFCBANK.NS.csv",
+      "source_sha256": "1dd1b531fb7df9d5a54518bf8d18f0b3b6a17803fb52d3b41dd85eaf7b49811e",
+      "source_rows": 1235,
+      "first_source_date": "2021-12-07",
+      "last_source_date": "2026-12-07",
+      "valid_feature_rows": 1036,
+      "latest_feature_date": "2026-12-07"
+    },
+    {
+      "ticker": "INFY",
+      "source_file": "data/clean_v4/INFY.NS.csv",
+      "source_sha256": "931283bfaa0fdba25625cf800e60557c6b6385424356d3b2ac5c7afa3d94b668",
+      "source_rows": 1235,
+      "first_source_date": "2021-12-07",
+      "last_source_date": "2026-12-07",
+      "valid_feature_rows": 1036,
+      "latest_feature_date": "2026-12-07"
+    },
+    {
+      "ticker": "ITC",
+      "source_file": "data/clean_v4/ITC.NS.csv",
+      "source_sha256": "6c16f4e7b59b1ab5a600c2200d768148ea08d82b2061ef56fbcb00e12d977627",
+      "source_rows": 1235,
+      "first_source_date": "2021-12-07",
+      "last_source_date": "2026-12-07",
+      "valid_feature_rows": 1036,
+      "latest_feature_date": "2026-12-07"
+    },
+    {
+      "ticker": "RELIANCE",
+      "source_file": "data/clean_v4/RELIANCE.NS.csv",
+      "source_sha256": "f215d2dd10dfded9c571c2e79deec8d387ef8f2c0212eac0f03810d83fda6cdb",
+      "source_rows": 1235,
+      "first_source_date": "2021-12-07",
+      "last_source_date": "2026-12-07",
+      "valid_feature_rows": 1036,
+      "latest_feature_date": "2026-12-07"
+    },
+    {
+      "ticker": "TCS",
+      "source_file": "data/clean_v4/TCS.NS.csv",
+      "source_sha256": "5ad529f3551631ded663a9a99ab6fb09b5ec2ad75c2f9a6b386540871d9880bb",
+      "source_rows": 1235,
+      "first_source_date": "2021-12-07",
+      "last_source_date": "2026-12-07",
+      "valid_feature_rows": 1036,
+      "latest_feature_date": "2026-12-07"
+    }
+  ],
+  "output_file": "data/prospective_v1/latest_features_v1.csv",
+  "output_sha256": "e658f3a5e501a9504087fac6601873916948fc9aec6a4c084f7b1fe09e7e21f2",
+  "model_training_performed": false,
+  "predictions_generated": false,
+  "research_only": true
+}
