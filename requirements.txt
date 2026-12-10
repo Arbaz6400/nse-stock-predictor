@@ -117,4 +117,5 @@ webencodings==0.6.1
 websocket-client==1.9.2
 websockets==16.1.1
 xgboost==3.2.0
+rfc8785==0.1.4
 yfinance==1.8.0
