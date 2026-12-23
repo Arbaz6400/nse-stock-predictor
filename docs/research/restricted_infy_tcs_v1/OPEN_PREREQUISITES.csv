@@ -1,0 +1,4 @@
+prerequisite_id,item,responsible_party,status
+PRQ-01,Formal Policy Sign-Off,Project Owner / Sponsor,PENDING OWNER REVIEW
+PRQ-02,Immutable Dataset Manifest Generation,Engineering / Research Team,READY TO EXECUTE UPON SIGN-OFF
+PRQ-03,Zero-Return Baseline Script Execution,Research Team,READY TO EXECUTE UPON MANIFEST

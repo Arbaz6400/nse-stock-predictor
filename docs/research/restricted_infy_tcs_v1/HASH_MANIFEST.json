@@ -1,0 +1,38 @@
+{
+  "NSE_V4_PRETRAINING_ACCEPTANCE_GATE_PACKAGE.zip": {
+    "size": 3317,
+    "sha256": "75e0a491fe0f3c30925dda848ddc2b4e3c2cf3c02aa9faf94ceb79399013e63d"
+  },
+  "EVIDENCE_RECONCILIATION_INFY_TCS.md": {
+    "size": 885,
+    "sha256": "8fac5be113637bc8b3cb1f776c8dae9b9f82fc1eebd09197f4d71c992c38d8af"
+  },
+  "INFY_TCS_DATASET_CONSTRUCTION_CHECKLIST.csv": {
+    "size": 715,
+    "sha256": "0389b881e2be5de80896a9870a206015e1ed1e054f57f7f40d209002fceb733f"
+  },
+  "OPEN_PREREQUISITES.csv": {
+    "size": 319,
+    "sha256": "621fd9222435012f360bec7c39afa843337d13fd4a42f3118aa8709d75bf0126"
+  },
+  "PRETRAINING_ACCEPTANCE_REPORT.md": {
+    "size": 827,
+    "sha256": "07c3eb4204be00e6a7ef25af2d7b97806901856d8bfc60ef655d7f17a7165aa2"
+  },
+  "DATASET_READINESS_DECISION.md": {
+    "size": 497,
+    "sha256": "c26418eac6b642b83316768d1f95a6da9173c0a29de2e65b9a23924d251eb05d"
+  },
+  "POLICY_OWNER_SIGNOFF.md": {
+    "size": 938,
+    "sha256": "9f00dc7fe2f50b887342c057dbe06290462495b8e773f763a1486705b6dab30f"
+  },
+  "FIRST_EXPERIMENT_EXECUTION_PLAN.md": {
+    "size": 766,
+    "sha256": "f5ddebc93ce5b53872421d6854368681066e68aa457d9ddf8fc898f25f692f10"
+  },
+  "ZERO_RETURN_BASELINE_PROTOCOL.md": {
+    "size": 690,
+    "sha256": "6aa4bd5143baa65425219cd6974bdb758fa02870419369508ff4759a8489183b"
+  }
+}

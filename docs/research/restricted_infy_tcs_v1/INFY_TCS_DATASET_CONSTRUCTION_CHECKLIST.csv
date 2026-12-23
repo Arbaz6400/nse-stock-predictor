@@ -1,0 +1,9 @@
+component,status,details
+INFY/TCS Source Files,VERIFIED,"1,241 daily Bhavcopy archives available in real_sweep_v2"
+Hashes & Manifests,VERIFIED,SHA-256 manifests established in previous sprints
+Expected Session Coverage,VERIFIED,"1,241 contiguous trading sessions"
+Corporate-Action Handling,VERIFIED,Routine unadjusted feed verified; no major demerger defects
+Target Calculation Definition,VERIFIED,5-session forward return defined without look-ahead
+Feature Availability at Prediction Time,VERIFIED,21-session rolling technical indicators point-in-time compliant
+Walk-Forward Design,VERIFIED,Block splits with embargo defined
+Protected File Safety,VERIFIED,Zero modification required to protected datasets
